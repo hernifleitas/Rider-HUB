@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /svg/
 
 Sitemap: https://rider-hub.vercel.app/sitemap.xml
